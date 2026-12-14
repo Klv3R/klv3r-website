@@ -4,6 +4,8 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>klv3r | Digital & Abstract Art</title>
+  <meta name="description" content="klv3r is an independent studio of digital and abstract art: generative waves, rings and color fields. Browse the gallery, exhibitions and contact klv3r.">
+  <meta name="theme-color" content="#0d0b16">
   <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
@@ -23,7 +25,7 @@
 
   <main>
     <section class="hero">
-      <img class="bg" src="images/hero.png" alt="Abstract gradient artwork in violet, pink and gold">
+      <img class="bg" src="images/hero.webp" srcset="images/hero-800.webp 800w, images/hero.webp 1600w" sizes="100vw" width="1600" height="1067" fetchpriority="high" alt="Abstract gradient artwork in violet, pink and gold">
       <div class="container">
         <h1>Color, code<br>and calm chaos.</h1>
         <p>Welcome to klv3r, a studio of digital and abstract art built from light, waves and patterns.</p>
@@ -36,15 +38,15 @@
         <h2>Featured works</h2>
         <div class="grid">
       <article class="card">
-        <img src="images/neon-waves.png" alt="Neon Waves - Layered sine fields in magenta and gold.">
+        <img src="images/neon-waves-800.webp" data-full="images/neon-waves-1600.webp" width="800" height="533" loading="lazy" decoding="async" alt="Neon Waves - Layered sine fields in magenta and gold.">
         <div class="body"><h3>Neon Waves</h3><p>Layered sine fields in magenta and gold.</p></div>
       </article>
       <article class="card">
-        <img src="images/ember-field.png" alt="Ember Field - A glowing core fading into dark red.">
+        <img src="images/ember-field-800.webp" data-full="images/ember-field-1600.webp" width="800" height="533" loading="lazy" decoding="async" alt="Ember Field - A glowing core fading into dark red.">
         <div class="body"><h3>Ember Field</h3><p>A glowing core fading into dark red.</p></div>
       </article>
       <article class="card">
-        <img src="images/moss-orbit.png" alt="Moss Orbit - Spiral rings in forest greens.">
+        <img src="images/moss-orbit-800.webp" data-full="images/moss-orbit-1600.webp" width="800" height="533" loading="lazy" decoding="async" alt="Moss Orbit - Spiral rings in forest greens.">
         <div class="body"><h3>Moss Orbit</h3><p>Spiral rings in forest greens.</p></div>
       </article>
         </div>
@@ -56,6 +58,6 @@
       <p>&copy; <span id="year">2026</span> klv3r &middot; klv3r.online &middot; Digital &amp; abstract art</p>
     </div>
   </footer>
-  <script src="js/main.js"></script>
+  <script src="js/main.js" defer></script>
 </body>
 </html>
