@@ -1,0 +1,11 @@
+flowchart LR
+  subgraph V["Visitor path (every page view)"]
+    U["User<br/>web browser"] -->|"1. DNS lookup"| D["DNS<br/>resolves klv3r.github.io"]
+    D -->|"2. CDN address"| C["CDN edge<br/>GitHub Pages CDN<br/>HTTPS + caching"]
+    C -->|"3. cache miss"| O["Origin<br/>GitHub Pages hosting<br/>static files"]
+  end
+  subgraph P["Deploy path (every git push)"]
+    Dev["Developer<br/>local Git"] -->|"git push"| R["Source repository<br/>GitHub: Klv3R/klv3r-website<br/>branch main"]
+    R -->|"triggers"| B["Auto build and deploy<br/>GitHub Pages"]
+    B -->|"publishes files"| O
+  end
