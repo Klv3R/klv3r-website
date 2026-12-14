@@ -424,6 +424,27 @@ textarea:focus {
   margin-bottom: 6px;
 }
 
+.doc-cover {
+  position: relative;
+  height: 240px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.file-kind {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  background: rgba(0, 0, 0, 0.45);
+  color: #fff;
+  font-size: 0.75rem;
+  font-weight: 800;
+  letter-spacing: 1px;
+  padding: 3px 10px;
+  border-radius: 999px;
+}
+
 .btn.small {
   padding: 8px 18px;
   font-size: 0.9rem;
