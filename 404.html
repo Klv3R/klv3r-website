@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Page not found | klv3r</title>
+  <script>
+    (function () {
+      var p = location.pathname.split("/");
+      var base = location.hostname.indexOf("github.io") > -1 ? "/" + p[1] + "/" : "/";
+      document.write('<base href="' + base + '">');
+    })();
+  </script>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav">
+      <a class="logo" href="index.html">klv<span>3</span>r</a>
+      <button class="menu-btn" aria-label="Menu">Menu</button>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="gallery.html">Gallery</a></li>
+        <li><a href="exhibitions.html">Exhibitions</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <main class="error-page">
+    <div class="container">
+      <div class="code">404</div>
+      <h1>This page wandered off the canvas.</h1>
+      <p>The page you are looking for does not exist or was moved.</p>
+      <a class="btn" href="index.html">Back to home</a>
+      &nbsp;<a class="btn" href="gallery.html">Browse the gallery</a>
+    </div>
+  </main>
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; <span id="year">2026</span> klv3r &middot; klv3r.online &middot; Digital &amp; abstract art</p>
+    </div>
+  </footer>
+  <script src="js/main.js"></script>
+</body>
+</html>

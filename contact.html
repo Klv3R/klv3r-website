@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact | klv3r</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav">
+      <a class="logo" href="index.html">klv<span>3</span>r</a>
+      <button class="menu-btn" aria-label="Menu">Menu</button>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="gallery.html">Gallery</a></li>
+        <li><a href="exhibitions.html">Exhibitions</a></li>
+        <li><a href="contact.html" class=active>Contact</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <main>
+    <div class="container page-title">
+      <h1>Contact</h1>
+      <p>Interested in a commission, a print or a collaboration? Send a message.</p>
+    </div>
+    <section>
+      <div class="container">
+        <form id="contact-form">
+          <div><label for="name">Name</label><input id="name" type="text" required></div>
+          <div><label for="email">Email</label><input id="email" type="email" required></div>
+          <div><label for="msg">Message</label><textarea id="msg" rows="5" required></textarea></div>
+          <button class="btn" type="submit">Send message</button>
+          <div class="form-msg" id="form-msg"></div>
+        </form>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; <span id="year">2026</span> klv3r &middot; klv3r.online &middot; Digital &amp; abstract art</p>
+    </div>
+  </footer>
+  <script src="js/main.js"></script>
+</body>
+</html>
